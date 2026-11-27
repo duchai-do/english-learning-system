@@ -1,0 +1,12 @@
+## Giai đoạn 2: Setup Development Environment
+
+- [x] Cài đặt môi trường lập trình.
+- [x] Khởi tạo Spring Boot.
+- [x] Khởi tạo cơ sở dữ liệu MySQL.
+- [x] Kết nối Spring Boot với MySQL.
+- [x] Cài đặt và kiểm thử Postman.
+- [x] Khởi tạo dự án Android Java.
+- [x] Tích hợp Retrofit và Gson.
+- [x] Kiểm thử Android với Backend.
+- [x] Khởi tạo giao diện Website.
+- [x] Kiểm thử Website với Backend.
