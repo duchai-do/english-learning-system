@@ -47,4 +47,19 @@ public class Answer {
     public Integer getSortOrder() {
         return sortOrder;
     }
+    public void setQuestion(Question question) {
+        this.question = question;
+    }
+
+    public void setAnswerText(String answerText) {
+        this.answerText = answerText;
+    }
+
+    public void setIsCorrect(Boolean isCorrect) {
+        this.isCorrect = isCorrect;
+    }
+
+    public void setSortOrder(Integer sortOrder) {
+        this.sortOrder = sortOrder;
+    }
 }

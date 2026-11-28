@@ -22,5 +22,6 @@ public interface QuizResultRepository
             Long quizId
     );
 
+    boolean existsByQuiz_Id(Long quizId);
     long countByUser_Id(Long userId);
 }
